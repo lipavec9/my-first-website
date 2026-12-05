@@ -16,3 +16,10 @@ My first personal website built using HTML and CSS.
 
 I created this project to improve my programming skills
 and learn how to build websites using HTML and CSS.
+
+## 🔮 Future Improvements
+
+- Add more pages
+- Improve website design
+- Make the website responsive
+- Learn JavaScript
