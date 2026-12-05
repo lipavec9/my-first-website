@@ -11,3 +11,8 @@ My first personal website built using HTML and CSS.
 - Basic HTML structure
 - CSS styling
 - How HTML and CSS work together
+
+## 💡 Why I Started
+
+I created this project to improve my programming skills
+and learn how to build websites using HTML and CSS.
